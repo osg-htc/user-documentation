@@ -26,7 +26,7 @@ nav:
       - "Job Duration Categories": htc_workloads/workload_planning/jobdurationcategory.md
       - "Convert your workflow from Slurm to HTCondor": htc_workloads/submitting_workloads/Slurm_to_HTCondor.md
     - Managing Data For Jobs:
-      - "Overview: Data Staging and Transfer to Jobs": htc_workloads/managing_data/overview.md
+      - "Overview: Data on the OSPool": htc_workloads/managing_data/overview.md
       - "Transfer Smaller Job Files to and from /home": htc_workloads/managing_data/file-transfer-via-htcondor.md
       - "Transfer Larger Job Files and Containers Using OSDF": htc_workloads/managing_data/osdf.md
       - "Transfer HTTP-available Files up to 1GB In Size": htc_workloads/managing_data/file-transfer-via-http.md
