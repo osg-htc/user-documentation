@@ -54,7 +54,19 @@ ssh username@ap4#.uw.osg-htc.org
 ```
 
 When you run this command, you may be asked for your SSH key passphrase.
-Enter your corresponding passphrase and you should be logged in to `ap4#.uw.osg-htc.org`.
+Enter your corresponding passphrase. 
+
+If you have enabled multi-factor authentication, you will then be prompted for 
+a verification code. Go to the authenticator app you registered with your account 
+and enter the code, select the OSG account, and then enter the code displayed on 
+the command line. 
+
+> ### Multi-Factor Authentication and SSH Keys
+> 
+> Starting in January 2027, we will be rolling out a requirement to add multi-factor 
+> authentication (MFA) to SSH key-based log ins. See details about setting up MFA
+> and using it to log in [here](../set-up-mfa)
+
 
 ### Option 2: Log in via Web Authentication
 
