@@ -3,9 +3,7 @@ ospool:
   path: htc_workloads/submitting_workloads/monitor_review_jobs.md
 ---
 
-[TOC]
-
-# Monitor and Review Jobs With condor_q and condor_history"
+# Monitor and Review Jobs With condor_q and condor_history
 
 ## Objectives
 This guide discusses how to monitor jobs in the queue with `condor_q` and to review jobs that have recently left the queue with `condor_history`. 
@@ -122,9 +120,6 @@ $ condor_q alice -held -af HoldReason | sort | uniq -c
 ```
 
 In the output above, four jobs were place on hold due to a "missing file or directory" in the path of `/home/alice/InputData.txt` that was specified in the `transfer_input_files` line of the submit file. Because HTCondor could not locate this input (possibly due to an incorrect file path), the job was placed on hold. Additionally, one job was placed on hold due to exceeding the requested memory specified in the submit file. 
-
-An in-depth guide on [troubleshooting](https://portal.osg-htc.org/documentation/htc_workloads/submitting_workloads/tutorial-error101/) issues with held jobs on the OSPool is available on our website. 
-
 
 ### View Machine Matches for a Job
 The `-analyze` and `-better-analyze` options can be used to view the number of machines that match to a job. These flags are often used to diagnose many problems, including understanding why a job has not started running. 
