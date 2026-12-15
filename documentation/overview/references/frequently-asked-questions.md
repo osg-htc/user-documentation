@@ -66,7 +66,7 @@ We offer virtual trainings twice-a-month, as well as an annual, week-long summer
 <details>
 <summary>Who may attend OSG workshops?</summary>
 <br>
-Workshops are available to any researcher affiliated with a U.S. academic, non-profit, or government institution.
+Workshops are available to any researcher affiliated with a U.S. academic or government institution.
 <br>
 </details>
 

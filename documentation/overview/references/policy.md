@@ -10,7 +10,7 @@ Access to OSG services and the Open Science Pool (OSPool) is contingent on compl
 
 As the below do not cover every possible scenario of potentially disruptive practices, OSG staff reserve the right to take any necessary corrective actions to ensure performance and resource availability for all users from OSG-managed Access Points. This may include the hold or removal of jobs, deletion of user data, deactivation of accounts, etc. In some cases, these actions may need to be taken without notifying the user.
 
-1. **By using the OSG resources, users are expected to follow the Open Science Pool [acceptable use policy](https://github.com/opensciencegrid/osgconnect-portal-markdowns/blob/master/signup_content/signup_modal.md)**, which includes appropriate scope of use and common user security practices. OSG resources are only available to individuals affiliated with a US-based academic, government, or non-profit organization, or with a research project led by an affiliated sponsor.
+1. **By using the OSG resources, users are expected to follow the Open Science Pool [acceptable use policy](https://github.com/opensciencegrid/osgconnect-portal-markdowns/blob/master/signup_content/signup_modal.md)**, which includes appropriate scope of use and common user security practices. OSG resources are only available to individuals affiliated with a US-based academic or government organization, or with a research project led by an affiliated sponsor.
 
 2. **Users can have up to 10,000 jobs queued, without taking additional steps**, and should submit multiple jobs via a single submit file, according to our online guides. Please write to us if you’d like to easily submit more!
 

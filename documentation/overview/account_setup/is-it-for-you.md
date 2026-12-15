@@ -14,7 +14,7 @@ independent of one another. For researchers
 who are not part of an organization with their own pool in the OSG, we offer the 
 [Open Science Pool (OSPool)](https://opensciencegrid.org/about/open_science_pool/), with dozens 
 of campuses contributing excess computing capacity in support of open science. The OSPool is available 
-for US-affiliated academic, government, and non-profit research projects and groups for their High Throughput Computing (HTC) workflows.
+for US-affiliated academic or government research projects and groups for their High Throughput Computing (HTC) workflows.
 
 Learn more about the services provided by the OSG that can support your HTC workload: 
 
@@ -60,7 +60,7 @@ using its resources include:
 
 **[Full OSG User Documentation](https://portal.osg-htc.org/documentation/)** including our [Roadmap to HTC Workload Submission](../../../htc_workloads/workload_planning/roadmap/)
 
-**[OSG User Training materials](../../../support_and_training/training/osgusertraining/)**. Any researcher affiliated with an academic, non-profit, or government US-based research project is welcome to attend our trainings. 
+**[OSG User Training materials](../../../support_and_training/training/osgusertraining/)**. Any researcher affiliated with an academic or government US-based research project is welcome to attend our trainings. 
 
 
 **Learn more and chat with a Research Computing Facilitator by [signing up for OSPool account](https://portal.osg-htc.org/application)**
