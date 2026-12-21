@@ -8,12 +8,12 @@ path:
 
 ## Job 1: A simple, nonparallel job
 
-First, using a text editing program (e.g. Nano, Vim), create a file called `short.sh` to use as an executable for our sample job:
+First, use a text editing program (e.g. Nano, Vim), create a file called `short.sh` to use as an executable for our sample job:
 
 
 	#!/bin/bash
 	# short.sh: a short discovery job
-        set -e
+   set -e
 	printf "Start time: "; /bin/date
 	printf "Job is running on node: "; /bin/hostname
 	printf "Job running as user: "; /usr/bin/id
@@ -30,9 +30,9 @@ Now, make the script executable.
 
 ### Run the job locally
 
-When possible, it is important to first test your job on your local resorces prior to submitting the job to HTCondor to run on the PATh Facility execution points.  This will help identify potential errors within the code prior to queuing many HTCondor jobs. 
+When possible, test your job on your local resources prior to submitting the job to HTCondor to run on the PATh Facility execution points. This will help identify potential errors within the code prior to queuing many HTCondor jobs. 
 
-For example, we can run this executable on our local terminal by typing: 
+For example, we can run this executable on our local terminal by running `short.sh`: 
 
 	$ ./short.sh
 	Start time: Wed Aug 21 09:21:35 CDT 2013
@@ -67,14 +67,26 @@ So far, so good! Let's create a simple (if verbose) HTCondor submit file by usin
 	#  description should be queued. We'll start with one job.
 	queue 1
 
+!!! note "Job runtime"
+
+	See the table below for our maximum job runtimes, and how to specify them. If `JobDurationCategory` is not specified, it defaults to `medium`, which is 14 days.
+    
+	| Option | Maximum runtime |
+	| --- | --- |
+	| `+JobDurationCategory = "medium"` (Default) | 14 days | 
+	| `+JobDurationCategory = "long"` | 30 days |
+
 ### More about projects
 
-The PATh Facility is using projects to track usage and charge the
-correct allocation. If you only have one project, you do not need to 
-worry about this - the system will map your jobs automatically to 
-that one project. However, if you have multiple ones, you will
-have to add an attribute to your submit file to indicate which 
-project to charge. The attribute name is `+ProjectName`.
+We use projects to track usage and charge the
+correct allocation on the PATh Facility.
+
+**If you only have one project**, the system will map your jobs automatically to 
+that one project. You do not need to do anything.
+
+**If you have multiple projects**, add the `+ProjectName` attribute
+to your submit file to indicate which project to charge.
+
 For example, if your project is `AmazingScience`, the line in
 the submit file (somewhere before the `queue` line) should
 be:
@@ -89,12 +101,12 @@ Submit the job using `condor_submit`:
 	Submitting job(s). 
 	1 job(s) submitted to cluster 144121.
 
-### Check the job status
+### Check the job's status
 
-The `condor_q` command tells the status of your jobs currently in the queue.
-Generally you will want to limit it to your own jobs: 
+The `condor_q` command tells the status of your jobs currently in the queue. By default,
+it only shows your jobs.
 
-	$ condor_q netid
+	$ condor_q
 	OWNER	   BATCH_NAME     SUBMITTED   DONE   RUN    IDLE  TOTAL JOB_IDS
 	netid	 ID: 1441271  12/10 14:18	 _	1      _      1 1441271.0
 
@@ -102,7 +114,7 @@ Generally you will want to limit it to your own jobs:
 	Total for netid: 1 jobs; 0 completed, 0 removed, 0 idle, 1 running, 0 held, 0 suspended
 	Total for all users: 3001 jobs; 0 completed, 0 removed, 2189 idle, 754 running, 58 held, 0 suspended
 
-You can also get status on a specific job cluster: 
+You can also get status on a specific job cluster by adding the `JobID` to the command: 
 
 	$ condor_q 1441271
 	OWNER	   BATCH_NAME     SUBMITTED   DONE   RUN    IDLE  TOTAL JOB_IDS
@@ -118,11 +130,12 @@ it hasn't started yet. If it's currently scheduled and running, it will
 appear in the `RUN` column. As it finishes up, it will then show in the `DONE` column.
 Once the job completes completely, it will not appear in `condor_q`. 
 
-Let's wait for your job to finish – that is, for `condor_q` not to show
-the job in its output. A useful tool for this is `condor_watch_q` – it efficiently
-monitors the status of your jobs by monitoring their corresponding log files. 
+### Monitor your job's status in real-time
+
+Use `condor_watch_q` to view your job's status in real-time. This tool 
+monitors your jobs' log files (as specified in the submit file).
 Let's submit the job again, and use `condor_watch_q` to follow the progress of 
-your job (the status will update at two-second intervals): 
+your job (the status will update every second): 
 
 	$ condor_submit tutorial01.submit
 	Submitting job(s). 
@@ -132,7 +145,12 @@ your job (the status will update at two-second intervals):
 
 When your job has completed, it will disappear from the list. 
 
-*Note*: To exit out of `condor_watch_q`, hold down Ctrl and press C. 
+!!! danger "Do not use `watch condor_q`
+   
+	Do not use `watch` in conjunction with `condor_q`. Frequent queries of the `condor_q`
+	command can overload the scheduler and decrease system performance for all users.
+
+	Instead, use `condor_watch_q`.
 
 ### Job history
 
