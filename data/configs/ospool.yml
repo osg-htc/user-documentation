@@ -28,7 +28,7 @@ nav:
     - Managing Data For Jobs:
       - "Overview: Data on the OSPool": htc_workloads/managing_data/overview.md
       - "Transfer small data to and from /home": htc_workloads/managing_data/file-transfer-via-htcondor.md
-      - "Transfer Larger Job Files and Containers Using OSDF": htc_workloads/managing_data/osdf.md
+      - "Transfer large data and containers via the OSDF": htc_workloads/managing_data/osdf.md
       - "Transfer HTTP-available Files up to 1GB In Size": htc_workloads/managing_data/file-transfer-via-http.md
       - "Use scp To Transfer Files To and From OSG Managed Access Points": htc_workloads/managing_data/scp.md
     - Using Software:
