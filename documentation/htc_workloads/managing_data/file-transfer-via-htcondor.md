@@ -3,136 +3,97 @@ ospool:
   path: htc_workloads/managing_data/file-transfer-via-htcondor.md
 ---
 
-Transfer Smaller Job Files To and From /home
-=======================
+# Transfer small data to and from `/home`
 
-As described in the [Overview: Data Staging and Transfer to Jobs](../overview/) 
-any data, files, or even software that is <1GB should be staged in 
-your `/home` directory on your Access Point. Files in your 
-`/home` directory can be transferred to jobs via your HTCondor submit file.
+Small data (<1 GB per file) should be staged in your `/home` directory. This guide shows you how to transfer input data and output data between your `/home` directory and your jobs.
 
-## Transfer Files From `/home` Using HTCondor
+!!! warning "Use `/ospool` and the OSDF for large data"
+   
+	Need to transfer large data (>1 GB per file) to and from your jobs? [Read our large data guide instead!](osdf.md)
 
-### Transfer Input Files from `/home`
+## Transfer input files from `/home`
 
-To transfer input files from `/home`, list the files by name in the
-`transfer_input_files` submit file option. You can use either absolute
-or relative paths to your input files. Multiple files can be specified
-using a comma-separated list.
+To transfer input files from `/home`, in your submit file, list your files using the `transfer_input_files` option. Multiple files should be delimited by commas.
 
-To transfer files from your `/home` directory use the `transfer_input_files` 
-statement in your HTCondor submit file. For example:
+For example:
 
-	# submit file example
+	transfer_input_files = my_data.csv, my_script.py, /home/user/reference_file.csv
+
+The path to the files listed is **relative** to the location of the submit file.
+
+!!! note "Absolute paths"
+	If you have files located in a different `/home` subdirectory, we recommend specifying the absolute path to those files.
+
+	For example:
+
+	```
+	transfer_input_files = /home/user/reference_file.csv
+	```
+
+	Any absolute paths are not replicated on the remote side. The job will only see your files in the top-level directory of the job.
+
+	In the above example your job sees `reference_file.csv`, not `/home/user/reference_file.csv`.
+
+## Transfer output files to `/home`
+
+### Default behavior
+
+If `transfer_output_files` is not specified, by default, HTCondor will transfer any new or modified files in the job's **top-level directory** back to your `/home` directory location from which you ran the `condor_submit` command. Files created in subdirectories of your job are *not* transferred back.
+
+<figure>
+<img src="../../../assets/transfer-output-files.png" width="250px">
+<figcaption>The directory structure of an example job on the execution point. In this example, according to its default behavior, HTCondor will only transfer the newly created <code>output_file</code> and will not transfer the subdirectory <code>output/</code>.<figcaption>
+</figure>
+
+!!! question "What is the top-level directory of a job?"
+
+	Your job runs in a scratch directory on the Execution Point. This is the top-level directory of the job. You can access the absolute path to this directory using the environment variable `_CONDOR_SCRATCH_DIR`.
 	
-	# transfer small file from /home 
-	transfer_input_files = my_data.csv
+	All input files are transferred to 	this directory, and it is from this path that a job starts to execute. After a job is completed, the top-level directory and all of its contents are deleted.
 
-Multiple files can be specified using a comma-separated list, for example:
+### Transfer specific output files to `/home`
 
-	# transfer multiple files from /home
-	transfer_input_files = my_data.csv, my_software.tar.gz, my_script.py
+To transfer specific output files from your job, use the `transfer_output_files` option, using a comma delimited list.
 
-When using `transfer_input_files` to transfer files located in `/home`, 
-keep in mind that the path to the file is relative to the location of 
-the submit file. If you have files located in a different `/home` subdirectory, 
-we recommend specifying the full path to those files, which is also a matter 
-of good practice, for example:
+For example:
 
-	transfer_input_files = /home/username/path/to/my_software.tar.gz
+	transfer_output_files = output_file, output/output_file1
 
-Note that the path is not replicated on the remote side. The job will only
-see `my_software.tar.gz` in the top level job directory.
+All files listed should be relative to the top-level directory of your job.
 
-Above, `username` refers to your access point username.
+Alternatively, you can delete the unrequired output files or move them to a subdirectory as a step in the bash executable script of your job — only the output files that remain in the top-level directory will be transferred back to your `/home` directory.
 
-## Use HTCondor To Transfer Outputs
+### Remap or rename output files
 
-By default, HTCondor will transfer any new or modified files in the     
-job's top-level directory back to your `/home` directory location from  
-which the `condor_submit` command was performed. **This behavior only   
-applies to files in the top-level directory of where your job executes, 
-meaning HTCondor will ignore any files created in subdirectories of the 
-job's top-level directory.** Several options exist for modifying this   
-default output file transfer behavior, including those described in     
-this guide.                                                             
+To place your output files in a different directory or rename them, use the `transfer_output_remaps` option in the HTCondor submit file.
 
-### What is the top-level directory of a job?
+For example:
 
-Before executing a job, HTCondor will create a new directory on the execute 
-node just for your job - this is the top-level directory of the job and the 
-path is stored in the environment variable `_CONDOR_SCRATCH_DIR`. All of the 
-input files transferred via `transfer_input_files` will first be written to 
-this directory and it is from this path that a job starts to execute. After 
-a job has completed the top-level directory and all of it's contents are 
-deleted.
+    transfer_output_remaps = "output1.txt = path/to/save/file/under/output.txt; output2.txt = path/to/save/file/under/RenamedOutput.txt"
 
-### Select Specific Output Files To Transfer to `/home` Using HTCondor
+### Group multiple output files for convenience
 
-As described above, HTCondor will, by default, transfer any files
-that are generated during the execution of your job(s) back to your
-`/home` directory. If your job(s) will produce multiple output files but
-you only need to retain a subset of these output files, you can use a submit
-file option to only transfer back this file: 
+If your jobs generate multiple output files, combine all of your output files into a single compressed tar archive for convenience.
 
-	transfer_output_files = output.svg
-
-Alternatively, you can delete the unrequired output files or move them to a subdirectory as
-a step in the bash executable script of your job - only the output files
-that remain in the top-level directory will be transferred back to your
-`/home` directory.
-
-### Organize Output Files in `/home`
-
-By default, output files will be copied back to the directory in `/home`
-where you ran the `condor_submit` command. To modify these behavior, 
-you can use the `transfer_output_remaps` option in the HTCondor submit file. 
-The syntax for `transfer_output_remaps` is: 
-
-    transfer_output_remaps = "Output1.txt = path/to/save/file/under/output.txt; Output2.txt = path/to/save/file/under/RenamedOutput.txt"
-
-### What if my output file(s) are not written to the top-level directory?
-
-If your output files are written to a subdirectory, use the steps described 
-[below](#group-multiple-output-files-for-convenience) to convert the output 
-directory to a "tarball" that is written to the top-level directory. 
-
-Alternatively, you can include steps in the executable bash script of 
-your job to move (i.e. `mv`) output files from a subdirectory to 
-the top-level directory. For example, if there is an output file that 
-needs to be transferred back to the login node named `job_output.txt` 
-written to `job_output/`:
+For example you can do this in your executable script:
 
 	#!/bin/bash
 	
-	# various commands needed to run your job
+	# Various commands needed to run your job
 	
-	# move csv files to scratch dir
-	mv job_output/job_output.txt $_CONDOR_SCRATCH_DIR
-
-### Group Multiple Output Files For Convenience
-
-If your jobs will generate multiple output files, we recommend combining
-all output into a compressed tar archive for convenience, particularly
-when transferring your results to your local computer from your login
-node. To create a compressed tar archive, include commands in your your
-bash executable script to create a new subdirectory, move all of the
-output to this new subdirectory, and create a tar archive. For example:
-
-	#!/bin/bash
+	# Create output tar archive
 	
-	# various commands needed to run your job
-	
-	# create output tar archive
-	mkdir my_output
-	mv my_job_output.csv my_job_output.svg my_output/
-	tar -czf my_job.output.tar.gz my_ouput/
+	mkdir results
+	mv output.csv output.svg results/
+	tar -czf results.tar.gz results/
 
-The example above will create a file called `my_job.output.tar.gz` that
-contains all the output that was moved to `my_output`. Be sure to create
-`my_job.output.tar.gz` in the top-level directory of where your job
-executes and HTCondor will automatically transfer this tar archive back
-to your `/home` directory.
+The example above will create a file called `results.tar.gz` that contains all the output that was moved to the `results/` directory. Be sure to create `results.tar.gz` in the top-level directory of where your job
+executes, and HTCondor will automatically transfer this tar archive back to your `/home` directory.
+
+## Related pages
+
+* [Overview: Data on the OSPool](overview.md)
+* [Transfer large data and containers using the OSDF](osdf.md)
 
 
 
