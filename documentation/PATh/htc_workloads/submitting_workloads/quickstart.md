@@ -74,7 +74,7 @@ So far, so good! Let's create a simple (if verbose) HTCondor submit file by usin
 	| Option | Maximum runtime |
 	| --- | --- |
 	| `+JobDurationCategory = "medium"` (Default) | 14 days | 
-   | `+JobDurationCategory = "long"` | 30 days |
+	| `+JobDurationCategory = "long"` | 30 days |
 
 ### More about projects
 
