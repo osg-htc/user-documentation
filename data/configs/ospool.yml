@@ -23,7 +23,7 @@ nav:
       - "Overview: Submit Jobs to the OSPool using HTCondor": htc_workloads/workload_planning/htcondor_job_submission.md
       - "Easily Submit Multiple Jobs": htc_workloads/submitting_workloads/submit-multiple-jobs.md
       - "Determining the Amount of Resources to Request in a Submit File ": htc_workloads/workload_planning/preparing-to-scale-up.md
-      - "Job Duration Categories": htc_workloads/workload_planning/jobdurationcategory.md
+      - "Specify maximum job runtimes": htc_workloads/workload_planning/jobdurationcategory.md
       - "Convert your workflow from Slurm to HTCondor": htc_workloads/submitting_workloads/Slurm_to_HTCondor.md
     - Managing Data For Jobs:
       - "Overview: Data on the OSPool": htc_workloads/managing_data/overview.md
