@@ -30,7 +30,7 @@ nav:
       - "Transfer small data to and from /home": htc_workloads/managing_data/file-transfer-via-htcondor.md
       - "Transfer large data and containers via the OSDF": htc_workloads/managing_data/osdf.md
       - "Transfer HTTP-available files": htc_workloads/managing_data/file-transfer-via-http.md
-      - "Use scp To Transfer Files To and From OSG Managed Access Points": htc_workloads/managing_data/scp.md
+      - "Upload and download files to the Access Point": htc_workloads/managing_data/scp.md
     - Using Software:
       - "Overview: Software on the Open Science Pool": htc_workloads/using_software/software-overview.md
       - "Compiling Software": htc_workloads/using_software/compiling-applications.md
