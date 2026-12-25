@@ -40,10 +40,9 @@ The path to the files listed is **relative** to the location of the submit file.
 
 If `transfer_output_files` is not specified, by default, HTCondor will transfer any new or modified files in the job's **top-level directory** back to your `/home` directory location from which you ran the `condor_submit` command. Files created in subdirectories of your job are *not* transferred back.
 
-<figure>
-<img src="../../../assets/transfer-output-files.png" width="250px">
-<figcaption>The directory structure of an example job on the execution point. In this example, according to its default behavior, HTCondor will only transfer the newly created <code>output_file</code> and will not transfer the subdirectory <code>output/</code>.<figcaption>
-</figure>
+![](../../assets/transfer-output-files.png){ width="250" }
+
+*The directory structure of an example job on the execution point. In this example, according to its default behavior, HTCondor will only transfer the newly created `output_file` and will not transfer the subdirectory `output/`.*
 
 !!! question "What is the top-level directory of a job?"
 

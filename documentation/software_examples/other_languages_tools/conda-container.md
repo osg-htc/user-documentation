@@ -7,7 +7,7 @@ ospool:
 
 The Anaconda/Miniconda distribution of Python is a common tool for installing and managing Python-based software and other tools. 
 
-There are two ways of using Conda on the OSPool: with [a tarball](../conda-tarball/), or via a
+There are two ways of using Conda on the OSPool: with [a tarball](conda-tarball.md), or via a
 custom Apptainer/Singularity container. Either works well, but the container
 solution might be better if your Conda environment contains non-Python tools.
 
@@ -27,7 +27,7 @@ Notes on terminology:
 <p style="color:blue;">To create the smallest, most portable Python installation possible, we recommend starting with Miniconda and installing only the packages you actually require.</p>
 
 To use a Miniconda installation for your jobs, create an Apptainer/Singularity definition file and
-build it (general instructions [here](../../../htc_workloads/using_software/containers-singularity/)).
+build it (general instructions [here](../../htc_workloads/using_software/containers-singularity.md)).
 
 ## Apptainer/Singularity Definition File
 
@@ -81,7 +81,7 @@ available to your jobs later). Once you are down exploring, exit the
 container by running `exit` or with `CTRL+D`
 
 It is important to use the correct transfer mechanism to get the 
-image to your job. Please make sure you use [OSDF](../../../htc_workloads/managing_data/osdf/)
+image to your job. Please make sure you use [OSDF](../../htc_workloads/managing_data/osdf.md)
 and version your container in the filename. For example:
 
     $ cp my-container.sif /ospool/protected/<username>/my-container-v1.sif

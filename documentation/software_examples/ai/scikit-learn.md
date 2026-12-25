@@ -20,7 +20,7 @@ code:
 
 Containers are detailed in our general documentation:
 
-  * [Containers - Apptainer/Singularity](../../../htc_workloads/using_software/containers-singularity/)
+  * [Containers - Apptainer/Singularity](../../htc_workloads/using_software/containers-singularity.md)
 
 ## Scikit-learn Python Code
 

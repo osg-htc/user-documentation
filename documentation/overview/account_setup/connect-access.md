@@ -11,7 +11,7 @@ guide until advised to by a Research Computing Facilitator**
 
 > To use the "OSG Connect" Access Points (`ap20.uc.osg-htc.org`, 
 > `ap21.uc.osg-htc.org`), you must have first registered and have your account approved
-> as described [here](../registration-and-login).
+> as described [here](registration-and-login.md).
 
 * If this is your first time logging in using OSG Connect, you'll need to first [set up multi factor authentication](#add-multi-factor-authentication-to-your-web-profile).
 
@@ -91,7 +91,7 @@ your PuTTY terminal prompt.
 ## Add a public SSH key to your web profile
 
 Log in to OSG Connect Access Points is via SSH key. To generate an SSH key pair, 
-see [this guide](../generate-add-sshkey) and then proceed with the following steps. 
+see [this guide](generate-add-sshkey.md) and then proceed with the following steps. 
 
 To add your public key to the OSG Connect log in node: 
 

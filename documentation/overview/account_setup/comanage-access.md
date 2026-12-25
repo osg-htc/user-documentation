@@ -10,15 +10,15 @@ will be using the `uw.osg-htc.org` Access Points.**
 
 > To use the `uw.osg-htc.org` Access Points (`ap40.uw.osg-htc.org`, `ap41.uw.osg-htc.org`, or `ap43.uw.osg-htc.org`), 
 > you must have first registered and have your account approved
-> as described [here](../registration-and-login).
+> as described [here](registration-and-login.md).
 
 ## Log in
 
 To log in, you can authenticate using one of two methods:
 
-1. [SSH key pair authentication](#option-2-log-in-via-ssh-key-pair-authentication) (requires uploading an SSH key)
+1. [SSH key pair authentication](#option-1-log-in-via-ssh-key-pair-authentication) (requires uploading an SSH key)
 
-2. [Browser-based web authentication](#option-1-log-in-via-web-authentication) (requires access to web browser)
+2. [Browser-based web authentication](#option-2-log-in-via-web-authentication) (requires access to web browser)
 
 ### Option 1: Log in via SSH Key Pair Authentication
 
@@ -26,25 +26,25 @@ You can login to the OSPool Access Point by uploading an SSH key to your [COmana
 
 The process below describes how to upload a public key to the registration website. 
 It assumes that a private/public key pair has already been generated. 
-If you need to generate a key pair, see this [guide](../generate-add-sshkey). 
+If you need to generate a key pair, see this [guide](generate-add-sshkey.md). 
 
 1. Return to the [Registration Page](https://registry.cilogon.org/registry/co_dashboards/dashboard/co:7) and login using your institutional credentials, if prompted.
 
 2. Click your name at the top right. In the dropdown box, click "My Profile (OSG)" button.
 
-      <img src="../../../assets/ap7-images/ssh-homepage-dropdown.png" class= "img-fluid"/>
+      ![](../../assets/ap7-images/ssh-homepage-dropdown.png)
 
 3. On the right hand side of your profile, click "Authenticators" link.
 
-      <img src="../../../assets/ap7-images/ssh-edit-profile.png" class= "img-fluid"/>
+      ![](../../assets/ap7-images/ssh-edit-profile.png)
 
 4. On the authenticators page, click the "Manage" button.
 
-      <img src="../../../assets/ap7-images/ssh-authenticator-select.png" class= "img-fluid"/>
+      ![](../../assets/ap7-images/ssh-authenticator-select.png)
 
 5. On the new SSH Keys page, click "Add SSH Key" and browse your computer to upload your public SSH key.
 
-      <img src="../../../assets/ap7-images/ssh-key-list.png" class= "img-fluid"/>
+      ![](../../assets/ap7-images/ssh-key-list.png)
 
 You can now log in to your `ap4#.uw.osg-htc.org` Access Point from the terminal using the following command, 
 being sure to replace `username` with your `uw.osg-htc.org` username and specifying the assigned ap4# in your Welcome Email (for example: `ap41`):

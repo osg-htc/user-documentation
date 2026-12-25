@@ -23,5 +23,5 @@ monthly, select "Last 1 year" for the _Period_, and "1M" for the _Bin size_.
 
 Here is an example of what the information provided will look like:
 
-<img src="../../../assets/gracc-screenshot.png" class= "img-fluid"/>
+![](../../assets/gracc-screenshot.png)
 

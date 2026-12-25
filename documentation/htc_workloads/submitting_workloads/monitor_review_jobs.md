@@ -129,7 +129,7 @@ For example, to view the site location where 100 jobs belonging to batch `122455
       3 WSU-GRID
 ```
 
-In this example, 71 jobs ran at Rice University (Rice-RAPID-Backfill) while only one job ran at Tufts University (Tufts-Cluster). If you would like to know which abbreviations correspond to which compute resource provider in the OSPool, you can [view a map of resource providers](https://osg-htc.org/campus-cyberinfrastructure/) or [contact our team](../../support_and_training/support/getting-help-from-RCFs/). 
+In this example, 71 jobs ran at Rice University (Rice-RAPID-Backfill) while only one job ran at Tufts University (Tufts-Cluster). If you would like to know which abbreviations correspond to which compute resource provider in the OSPool, you can [view a map of resource providers](https://osg-htc.org/campus-cyberinfrastructure/) or [contact our team](../../support_and_training/support/getting-help-from-RCFs.md). 
 
 
 ### View and troubleshoot held jobs

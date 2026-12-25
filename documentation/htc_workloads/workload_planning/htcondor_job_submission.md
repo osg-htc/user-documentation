@@ -11,7 +11,7 @@ This guide discusses the mechanics of creating and submitting jobs to the OSPool
 ## OSPool Workflow Overview
 The process of running computational workflows on OSG resources follows the following outline: 
 
-<img src="../../../assets/overview_htcondor_job_submission.png" class= "img-fluid"/>
+![](../../assets/overview_htcondor_job_submission.png)
 
 **Terminology:**
 

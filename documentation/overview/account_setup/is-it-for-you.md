@@ -58,9 +58,9 @@ using its resources include:
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/vpJPPjoQ3QU?si=nIqhW8_mgdlKVpUZ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-**[Full OSG User Documentation](https://portal.osg-htc.org/documentation/)** including our [Roadmap to HTC Workload Submission](../../../htc_workloads/workload_planning/roadmap/)
+**[Full OSG User Documentation](https://portal.osg-htc.org/documentation/)** including our [Roadmap to HTC Workload Submission](../../htc_workloads/workload_planning/roadmap.md)
 
-**[OSG User Training materials](../../../support_and_training/training/osgusertraining/)**. Any researcher affiliated with an academic, non-profit, or government US-based research project is welcome to attend our trainings. 
+**[OSG User Training materials](../../support_and_training/training/osgusertraining.md)**. Any researcher affiliated with an academic, non-profit, or government US-based research project is welcome to attend our trainings. 
 
 
 **Learn more and chat with a Research Computing Facilitator by [signing up for OSPool account](https://portal.osg-htc.org/application)**

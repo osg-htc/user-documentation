@@ -27,6 +27,9 @@ This folder is what will be read by the MKDOCS website to create the documentati
 In the ```./data/configs``` folder you will find the navigation for the websites. This file will have to be 
 edited whenever documentation is added or removed. 
 
+```./data/configs/ospool-llms.md``` is the introduction to the OSPool's ```llms.txt```, which AI assistants read 
+when helping OSPool users. Keep its limits and paths in step with the pages it summarizes. 
+
 In the ```./data/docs/``` is the pre-processed documentation. The documentation here is nested according
 to the path in each documents frontmatter. **You should not edit any files in this folder**
 
@@ -124,19 +127,23 @@ vary.
 
 #### Other Portal Documentation 
 
-All links to other portal documentation should be a relative link ( prepended with ../ ). 
+Link to the other page's Markdown file, relative to the page you are on. Use the locations in 
+```./data/docs/ospool```, which match the site's URLs. The build turns these into the right URLs and reports 
+any that are broken. Do not link to the published directory (```../previous-training-events/```), because the 
+site generator will not resolve it correctly.
 
-For instance, starting on the OSG User School Page:
+For instance, starting on the OSG User School page (```support_and_training/training/osg-user-school.md```), 
+link to a page in the same directory with:
 
-[https://portal.osg-htc.org/documentation/support_and_training/training/osg-user-school/](https://portal.osg-htc.org/documentation/support_and_training/training/osg-user-school/) 
+```previous-training-events.md```
 
-To link to a page in the same directory you would use:
+To link to a document in another directory use:
 
-[../previous-training-events/](https://portal.osg-htc.org/documentation/support_and_training/training/osg-user-school/../previous-training-events/)
+```../../software_examples/python/tutorial-wordfreq/README.md```
 
-To link to a document in another directory farther up the tree you can use:
+Images work the same way. Use Markdown image syntax, not an ```<img>``` tag:
 
-[../../../software_examples/python/tutorial-wordfreq/](https://portal.osg-htc.org/documentation/support_and_training/training/osg-user-school/../../../software_examples/python/tutorial-wordfreq/)
+```![](../../assets/osg-school-2024-attendees.jpeg)```
 
 #### Tutorials
 

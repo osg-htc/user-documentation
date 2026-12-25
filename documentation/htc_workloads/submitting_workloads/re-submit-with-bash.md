@@ -10,9 +10,9 @@ This guide is based on the original scripts from Jarryd Ramborger at the George 
 
 ## Overview
 
-HTCondor allows for [submitting multiple jobs from a single submit file](../submit-multiple-jobs). Many users find the `queue <var> from <list>` option particularly helpful, as it allows users to submit multiple jobs with one or more distinct variables per job. However, creating this list for hundreds of jobs becomes inefficient to do manually. How can you automate creation of this list? Furthermore, what if you want to rerun only *some* runs and not all?
+HTCondor allows for [submitting multiple jobs from a single submit file](submit-multiple-jobs.md). Many users find the `queue <var> from <list>` option particularly helpful, as it allows users to submit multiple jobs with one or more distinct variables per job. However, creating this list for hundreds of jobs becomes inefficient to do manually. How can you automate creation of this list? Furthermore, what if you want to rerun only *some* runs and not all?
 
-This guide will walk through the basics of submitting and rerunning jobs with multiple variables by leveraging bash scripting. To fully utilize this guide, users should be familiar with using [`queue <var> from <list>` in submitting multiple jobs](../submit-multiple-jobs/#2-submit-multiple-jobs-with-one-or-more-distinct-variables-per-job).
+This guide will walk through the basics of submitting and rerunning jobs with multiple variables by leveraging bash scripting. To fully utilize this guide, users should be familiar with using [`queue <var> from <list>` in submitting multiple jobs](submit-multiple-jobs.md#2-submit-multiple-jobs-with-one-or-more-distinct-variables-per-job).
 
 ## Before you start: Consider your own workflow
 
@@ -58,7 +58,7 @@ Consider a pipeline in which a researcher needs to analyze hundreds of .mp4 vide
 The researcher needs to run `analyze_videos.sh` on each .mp4 file. They plan to use the `queue <var> from <list>` syntax to submit all their jobs from a single submit file. To create their list, they can manually copy and paste the path of each .mp4 file into a text document, but this can soon becomes a tedious task. How can they automate this process?
 
 ### Create a list of files using Bash scripting
-Instead of copy and pasting the path to each video manually, we can leverage Bash scripting to do this for us. There are multiple ways to achieve this: if all the files were in one directory, we could use simple `ls *.mp4 > job_list.txt` command, similar to the example in the [Easily Submit Multiple Jobs guide](../submit-multiple-jobs/#2-submit-multiple-jobs-with-one-or-more-distinct-variables-per-job).
+Instead of copy and pasting the path to each video manually, we can leverage Bash scripting to do this for us. There are multiple ways to achieve this: if all the files were in one directory, we could use simple `ls *.mp4 > job_list.txt` command, similar to the example in the [Easily Submit Multiple Jobs guide](submit-multiple-jobs.md#2-submit-multiple-jobs-with-one-or-more-distinct-variables-per-job).
 
 However, the files are listed in multiple sub-directories, so in this case, we will use the `find` command to recursively find the .mp4 files. `find` can be a powerful tool - read more about the `find` command [here](https://help.ubuntu.com/community/find).
 
@@ -103,14 +103,8 @@ done
     
     ```
     videos/dataset1/2024-09-18-mouse2.mp4
-    ```<br>
-    ```
     videos/dataset1/2024-09-18-mouse1.mp4
-    ```<br>
-    ```
     videos/dataset2/2024-10-31-mouse1.mp4
-    ```<br>
-    ```
     videos/dataset2/2024-10-31-mouse2.mp4
     ```
     
@@ -430,4 +424,4 @@ Submitting job(s)..
 
 ## Get Help
 
-For assistance, questions, or discussing strategy, please email the OSG Research Facilitation team at [support@osg-htc.org](mailto:support@osg-htc.org) or attend our [Virtual Office Hours](../../../support_and_training/support/getting-help-from-RCFs/#virtual-office-hours).
+For assistance, questions, or discussing strategy, please email the OSG Research Facilitation team at [support@osg-htc.org](mailto:support@osg-htc.org) or attend our [Virtual Office Hours](../../support_and_training/support/getting-help-from-RCFs.md#virtual-office-hours).

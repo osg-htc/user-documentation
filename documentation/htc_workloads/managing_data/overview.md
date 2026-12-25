@@ -39,7 +39,7 @@ Use your `/home` directory to stage input and output files when:
 
 If you have many small input files that are greater than 1GB total, you should consolidate the files into a single zip or tar file and place them in your `/ospool` directory.
 
-[Transfer Job Files in /home](../file-transfer-via-htcondor/){ .md-button .md-button--primary }
+[Transfer Job Files in /home](file-transfer-via-htcondor.md){ .md-button .md-button--primary }
 
 ### Place larger files and containers in `/ospool`
 
@@ -52,7 +52,7 @@ Use your `/ospool` directory to stage job files when:
 
 Files in the `/ospool` directory are typically transferred to jobs using the OSDF file transfer protocol.
 
-[Transfer Job Files in /ospool](../osdf#where-to-put-your-files){ .md-button .md-button--primary}
+[Transfer Job Files in /ospool](osdf.md#where-to-put-your-files){ .md-button .md-button--primary}
 
 !!! warning "Caching with the OSDF"
 
@@ -65,7 +65,7 @@ Most common Unix tools or file transfer programs such as `rsync`, `scp`, Putty, 
 `gFTP`, etc. can be used to upload data from your computer to access
 point, or to download files from the access point.
 
-[Data Transfer Guide](../scp){.md-button .md-button--primary}
+[Data Transfer Guide](scp.md){.md-button .md-button--primary}
 
 ## Data policies
 
@@ -75,5 +75,5 @@ Data spaces is meant for active calculations only. You should move data off the 
 
     We do not keep any backups of our data storage locations. It is your responsibility to back up your data in external locations.
 
-Please see the [OSPool Policies](../../../overview/references/policy/) for our full data usage policies.
+Please see the [OSPool Policies](../../overview/references/policy.md) for our full data usage policies.
 

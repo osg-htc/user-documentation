@@ -504,6 +504,6 @@ directly in your jobs or as base images if you want to define your own.
     <br>[Container Definition](https://github.com/opensciencegrid/osgvo-tensorflow-gpu)<br>
 
 
-[container-apptainer]: ../../../htc_workloads/using_software/containers-singularity/
-[container-docker]: ../../../htc_workloads/using_software/containers-docker/
+[container-apptainer]: https://portal.osg-htc.org/documentation/htc_workloads/using_software/containers-singularity/
+[container-docker]: https://portal.osg-htc.org/documentation/htc_workloads/using_software/containers-docker/
 

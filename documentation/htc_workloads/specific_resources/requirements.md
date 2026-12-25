@@ -14,7 +14,7 @@ on a node with a specific operating system.
 HTCondor provides several options for "steering" your jobs to appropriate
 nodes and system environments. The `request_cpus`, `request_gpus`, `request_memory`, and `request_disk`
 submit file attributes should be used to specify the hardware needs of your jobs.
-Please see our guides [Multicore Jobs](../../../htc_workloads/specific_resource/multicore-jobs/) and [Large Memory Jobs](../../../htc_workloads/specific_resource/large-memory-jobs/)
+Please see our guides [Multicore Jobs](multicore-jobs.md) and [Large Memory Jobs](large-memory-jobs.md)
 for more details.
 
 HTCondor also provides a `requirements` attribute and feature-specific
@@ -108,7 +108,7 @@ Below is a list of common attributes that you can include in your submit file `r
   and project ones like `HAS_CVMFS_xenon_opensciencegrid_org`.
 
 For GPU attribtues, such as GPUs' compute capability, see our
-[GPU guide](../../../htc_workloads/specific_resource/gpu-jobs/).
+[GPU guide](gpu-jobs.md).
 
 
 ## Non-x86 Based Architectures

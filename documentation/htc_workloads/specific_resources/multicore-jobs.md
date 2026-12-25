@@ -27,4 +27,4 @@ were actually assigned to your job.
 
 **MPI Jobs**
 
-For jobs that require MPI, see our [OpenMPI Jobs](../../../htc_workloads/specific_resource/openmpi-jobs/) guide. 
+For jobs that require MPI, see our [OpenMPI Jobs](openmpi-jobs.md) guide. 

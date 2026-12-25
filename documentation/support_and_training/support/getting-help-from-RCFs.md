@@ -53,4 +53,4 @@ We are happy to arrange meetings outside of designated Office Hours. Email us to
 ## Training Opportunities
 The RCF team runs regular trainings on the third Tuesday of the month from September through May. See upcoming training dates, registration information, and materials on our training page.
 
-[OSPool Training page](../../../support_and_training/training/osgusertraining/){.md-button .md-button--primary}
+[OSPool Training page](../training/osgusertraining.md){.md-button .md-button--primary}
