@@ -29,8 +29,8 @@ into HTCondor. [Skip to this example](#comparing-slurm-and-htcondor-files).
 ## Special Considerations for the OSPool
 
 - HTCondor on **OSPool** does not use **modules** and a **shared file system**. A user needs to identify every component of their jobs and transfer them from their access point to the execute node. The slides of the [new user training](https://docs.google.com/presentation/d/1z-f81xtk_ZXeJcA1kX60JoScXdGfe-xgsB9g5YemrqI/edit#slide=id.g10c0fd09133_0_7) contians more detils about it.
-- Instead of relying on modules, please use the [different conatiners](../../using_software/available-containers-list/) available on the OSPool or make your own [container](../../using_software/containers-singularity/). Please remember the faciliation team is here to [support you](../../../support_and_training/support/getting-help-from-RCFs/).
-- By default the [wall time limit](../../workload_planning/jobdurationcategory/) on 
+- Instead of relying on modules, please use the [different conatiners](../using_software/available-containers-list.md) available on the OSPool or make your own [container](../using_software/containers-singularity.md). Please remember the faciliation team is here to [support you](../../support_and_training/support/getting-help-from-RCFs.md).
+- By default the [wall time limit](../workload_planning/jobdurationcategory.md) on 
 the OSPool is 10 hours. 
 
 ## Comparing Slurm and HTCondor Files

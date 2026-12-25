@@ -98,8 +98,8 @@ When migrating, note a key difference in syntax:
  * `container_image` **must** be specified **without** quotes.
 
 
-[predefined]: ../available-containers-list/
-[docker]: ../containers-docker/
-[apptainer]: ../containers-singularity/
-[osdf]: ../../managing_data/osdf/
+[predefined]: available-containers-list.md
+[docker]: containers-docker.md
+[apptainer]: containers-singularity.md
+[osdf]: ../managing_data/osdf.md
 

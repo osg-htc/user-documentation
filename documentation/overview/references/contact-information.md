@@ -15,5 +15,5 @@ For help managing an OSG Mailing list membership, lease refer to our [managing m
 
 To get started using OSG resources, for support or operational issues, or to request OSPool account information, email [support@osg-htc.org](mailto:support@osg-htc.org).
 
-For any assistance or technical questions regarding jobs or data, please see our page on how to [Get Help](../../../support_and_training/get_help%21/getting-help-from-RCFs/)
+For any assistance or technical questions regarding jobs or data, please see our page on how to [Get Help](../../support_and_training/support/getting-help-from-RCFs.md)
 and/or contact the OSG Research Facilitation team at [support@osg-htc.org](mailto:support@osg-htc.org)

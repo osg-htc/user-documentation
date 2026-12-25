@@ -12,7 +12,7 @@ OSG Access Point. For this example, we will be compiling Samtools which is a ver
 common bioinformatics software for working with aligned sequencing data. We hope that 
 this specific example helps illustrate the general compilation steps that 
 can be applied to many other software compilations. For a general introduction to software 
-compilation, please see our [Compiling Software guide](../../../htc_workloads/using_software/compiling-applications/).
+compilation, please see our [Compiling Software guide](compiling-applications.md).
 
 ## Two Examples
 
@@ -219,7 +219,7 @@ First move to `my-software/`, then create the tar archive:
 The last command in the above example returns the size of our tar archive. This is 
 important for determine the appropriate method that we should use for transferring 
 this file along with our subsequent jobs. To learn more, please see 
-[Overview: Data Staging and Transfer to Jobs](../../../htc_workloads/managing_data/overview).
+[Overview: Data Staging and Transfer to Jobs](../managing_data/overview.md).
 
 To clean up and clear out space in your home directory, we recommend deleting the Samtools source 
 code directory.
@@ -413,7 +413,7 @@ First move to `my-software/`, then create the tar archive:
 The last command in the above example returns the size of our tar archive. This is 
 important for determine the appropriate method that we should use for transferring 
 this file along with our subsequent jobs. To learn more, please see 
-[Introduction to Data Management on OSG](../../../htc_workloads/managing_data/overview/).
+[Introduction to Data Management on OSG](../managing_data/overview.md).
 
 Follow the these same steps for creating a tar archive of the xz-5.2.5 library as well. 
 

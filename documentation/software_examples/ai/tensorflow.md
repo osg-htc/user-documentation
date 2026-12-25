@@ -26,8 +26,8 @@ full operating system image, containing not only the complex software package, b
 dependencies and environment configuration as well. Working with GPUs and
 containers are detailed in the general documentation:
 
-  * [GPU Jobs](../../../htc_workloads/specific_resource/gpu-jobs/)
-  * [Containers - Apptainer/Singularity](../../../htc_workloads/using_software/containers-singularity/)
+  * [GPU Jobs](../../htc_workloads/specific_resource/gpu-jobs.md)
+  * [Containers - Apptainer/Singularity](../../htc_workloads/using_software/containers-singularity.md)
 
 ## TensorFlow Python Code
 

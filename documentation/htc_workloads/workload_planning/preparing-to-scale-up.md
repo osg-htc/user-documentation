@@ -60,7 +60,7 @@ and `submit` files meaningful names so you know which results refer to which tes
 
 In the HTCondor submit file, you must explicitly request the number of 
 CPUs (i.e. cores), and the amount of disk and memory that the job needs 
-to complete successfully, and identify a [JobDurationCategory](../../../htc_workloads/workload_planning/roadmap/). 
+to complete successfully, and identify a [JobDurationCategory](roadmap.md). 
 When you submit a job for the 
 first time, you may not know just how much to request and that's OK. 
 Below are some suggestions for making resource requests for initial test 
@@ -78,10 +78,10 @@ and use multiple cpus.
 
     - There is limited support for multicore work in OSG. To learn more, 
     see our guide on 
-    [Multicore Jobs](../../../htc_workloads/specific_resource/multicore-jobs/)
+    [Multicore Jobs](../specific_resource/multicore-jobs.md)
     
     - Depending on how long you expect your test jobs to take on a single core, you may need to identify a
-    non-default [JobDurationCategory](../../../htc_workloads/workload_planning/roadmap/), or consider implementing self-checkpointing.
+    non-default [JobDurationCategory](roadmap.md), or consider implementing self-checkpointing.
 
 - To inform initial **disk requests** always look at the size of your input 
 files. At a minimum, you need to request enough disk to support all 
@@ -145,7 +145,7 @@ For example:
 
 Once you have a single test job that completes successfully, the next 
 step is to submit a small batch of test jobs (e.g. 5 or 10 jobs) 
-[**using a single submit file**](../../../htc_workloads/submitting_workloads/submit-multiple-jobs/). Use this small-scale 
+[**using a single submit file**](../submitting_workloads/submit-multiple-jobs.md). Use this small-scale 
 multi-job submission test to ensure that all jobs complete successfully, produce the 
 desired output, and do not conflict with each other when submitted together. Once 
 you are confident that the jobs will complete as desired, then scale up to submitting 
@@ -188,6 +188,6 @@ to remove intermediate and/or unnecessary files as part of your job.
 
 To help manage complicated workflows, consider a workflow manager such 
 as HTCondor's built-in [DAGman](https://research.cs.wisc.edu/htcondor/dagman/dagman.html)
-or the HTCondor-compatible [Pegasus](../../../htc_workloads/automated_workflows/tutorial-pegasus/) 
+or the HTCondor-compatible [Pegasus](../automated_workflows/tutorial-pegasus/README.md) 
 workflow tool.
  

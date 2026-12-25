@@ -40,7 +40,7 @@ hosts.
 
  * Test their software/code on an EL9 machine to see their software needs to be rebuilt, and
    then update the job requirements line to refer to `RHEL 9`. See 
-   [Requirements](../requirements/#requirements)
+   [Requirements](requirements.md#requirements)
 
 or
 
@@ -59,8 +59,8 @@ Using a software container to provide a base version of Linux will allow
 you to run on any nodes in the OSPool regardless of the operating
 system it is running, and not limit you to a subset of nodes.
 
- * [Apptainer/Singularity](../../using_software/containers-singularity/)
- * [Docker](../../using_software/containers-docker/)
+ * [Apptainer/Singularity](../using_software/containers-singularity.md)
+ * [Docker](../using_software/containers-docker.md)
 
 ### Option 2: Transition to a New Operating System
 
@@ -68,7 +68,7 @@ At any time, you can require a specific operating system version
 (or versions) for your jobs. Instructions for requesting a specific
 operating system(s) are outlined here:
 
- * [Requirements](../requirements/#requirements)
+ * [Requirements](requirements.md#requirements)
 
 This option is more limiting because you are restricted to operating
 systems used by OSPool, and the number of nodes running that operating

@@ -113,5 +113,5 @@ For a calendar version of these events see:
 
 ## Materials
 
-All of our training materials are public and provided under the [Past Training Materials](../materials/)
+All of our training materials are public and provided under the [Past Training Materials](materials.md)
 

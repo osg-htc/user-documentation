@@ -136,6 +136,6 @@ following types of GPUs:
 For GPU-enabled machine learning libraries, we recommend using 
 software containers to set up your software for jobs: 
 
-  * [Containers - Apptainer/Singularity](../../../htc_workloads/using_software/containers-singularity/)
+  * [Containers - Apptainer/Singularity](../using_software/containers-singularity.md)
   * [Sample TensorFlow GPU Container Image Definition](https://github.com/opensciencegrid/osgvo-tensorflow-gpu/blob/master/Dockerfile)
   * [TensorFlow Example Job](../../../software_examples/machine_learning/tutorial-tensorflow-containers/)

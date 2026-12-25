@@ -24,7 +24,7 @@ in the [Getting Help](#getting-help) section below.
 The Open Science Pool is best-suited for computing work that can be run as many, independent 
 tasks, in an approach called "high throughput computing." For more information 
 on what kind of work is a good fit for the OSPool, 
-see [Is the Open Science Pool for You?](../../../overview/account_setup/is-it-for-you/). 
+see [Is the Open Science Pool for You?](../../overview/account_setup/is-it-for-you.md). 
 
 Learn more about the services provided by the OSG in this video: 
 
@@ -62,7 +62,7 @@ understand how HTCondor job submission works. The following guide
 outlines how job submission works, and it includes a tutorial for
 submitting and monitoring a basic job.
 
-- [Overview: Submit Jobs to the OSPool using HTCondor](../../../htc_workloads/workload_planning/htcondor_job_submission/)
+- [Overview: Submit Jobs to the OSPool using HTCondor](htcondor_job_submission.md)
 
 ## 4. Test a First Job
 
@@ -75,23 +75,23 @@ recommend starting a *single* test job.
 
 Software is an integral part of your HTC workflow.  Whether you’ve written it yourself, inherited it from your research group, or use common open-source packages, any required executables and libraries will need to be made available to your jobs if they are to run on the OSPool. 
 
-We recommend most users to use containers to prepare their software, as containers ensure a consistent software environment across all machines. Users should read through [Using Software on the Open Science Pool](../../../htc_workloads/using_software/software-overview/) to help you determine the best way to provide your software. We also have the following guides/tutorials for each major software portability approach:
+We recommend most users to use containers to prepare their software, as containers ensure a consistent software environment across all machines. Users should read through [Using Software on the Open Science Pool](../using_software/software-overview.md) to help you determine the best way to provide your software. We also have the following guides/tutorials for each major software portability approach:
 
-- To **use Apptainer/Singularity/Docker containers** for your jobs (recommended for most users), see the [Create an Apptainer/Singularity Container Image](../../../htc_workloads/using_software/containers-singularity/)
-- To **install your own software**, begin with the guide on [Compiling Software](../../../htc_workloads/using_software/compiling-applications/) and then complete the [Example Software Compilation tutorial](../../../htc_workloads/using_software/example-compilation/).
-- To **use precompiled binaries**, try the example presented in the [AutoDock Vina tutorial](../../../software_examples/drug_discovery/tutorial-AutoDockVina/) and/or the [Julia tutorial](../../../software_examples/other_languages_tools/julia-on-osg/).
+- To **use Apptainer/Singularity/Docker containers** for your jobs (recommended for most users), see the [Create an Apptainer/Singularity Container Image](../using_software/containers-singularity.md)
+- To **install your own software**, begin with the guide on [Compiling Software](../using_software/compiling-applications.md) and then complete the [Example Software Compilation tutorial](../using_software/example-compilation.md).
+- To **use precompiled binaries**, try the example presented in the [AutoDock Vina tutorial](../../software_examples/drug_discovery/tutorial-AutoDockVina/README.md) and/or the [Julia tutorial](../../software_examples/other_languages_tools/julia-on-osg.md).
 
 Finally, here are some additional guides specific to some of the most common scripting languages and software tools used on OSPool:
 
-- [Python](../../../software_examples/python/manage-python-packages/)
-- [R](../../../software_examples/r/tutorial-R/)
+- [Python](../../software_examples/python/manage-python-packages.md)
+- [R](../../software_examples/r/tutorial-R/README.md)
 - [Tensorflow](../../../software_examples/ai/tutorial-tensorflow-containers/)
 - [BLAST](../../../software_examples/bioinformatics/tutorial-blast-split/)
 
 ### Manage your data
 
 The data for your jobs will need to be transferred to each job that runs in the OSPool, 
-and HTCondor has built-in features for getting data to jobs. Our [Data Management](../../../htc_workloads/managing_data/overview/) guide
+and HTCondor has built-in features for getting data to jobs. Our [Data Management](../managing_data/overview.md) guide
 discussed the relevant approaches, when to use them, and where to stage data for each.
 <!--
 - Pick a tutorial?
@@ -104,7 +104,7 @@ discussed the relevant approaches, when to use them, and where to stage data for
 
 ### Assign the Appropriate Job Duration Category
 
-Jobs running in the OSPool may be interrupted at any time and will be re-run by HTCondor, unless a single execution of a job exceeds the allowed duration. Jobs expected to take longer than 10 hours will need to identify themselves as 'Long' according to our [Job Duration policies](../../../htc_workloads/workload_planning/jobdurationcategory/). Note that jobs expected to take longer than 20 hours are not a good fit for the OSPool (see [Is the Open Science Pool for You?](../../../overview/account_setup/is-it-for-you/)) without implementing self-checkpointing (see [Special Use Cases](#6-special-use-cases)).
+Jobs running in the OSPool may be interrupted at any time and will be re-run by HTCondor, unless a single execution of a job exceeds the allowed duration. Jobs expected to take longer than 10 hours will need to identify themselves as 'Long' according to our [Job Duration policies](jobdurationcategory.md). Note that jobs expected to take longer than 20 hours are not a good fit for the OSPool (see [Is the Open Science Pool for You?](../../overview/account_setup/is-it-for-you.md)) without implementing self-checkpointing (see [Special Use Cases](#6-special-use-cases)).
 
 ## 5. Scale Up
 
@@ -113,8 +113,8 @@ up in one or two steps (first run a subset consisting of several jobs, before ru
 HTCondor has many useful features that make it easy to submit
 multiple jobs with the same submit file.  
 
-- [Easily submit multiple jobs](../../../htc_workloads/submitting_workloads/submit-multiple-jobs/)
-- [Scaling up after success with test jobs](../../../htc_workloads/workload_planning/preparing-to-scale-up/) discusses how to test your jobs for duration, memory and disk usage, and the total amount of space your jobs will need.
+- [Easily submit multiple jobs](../submitting_workloads/submit-multiple-jobs.md)
+- [Scaling up after success with test jobs](preparing-to-scale-up.md) discusses how to test your jobs for duration, memory and disk usage, and the total amount of space your jobs will need.
 
 <!-- TODO: Making jobs resilient* -->
 
@@ -124,13 +124,13 @@ If you think any of the below applies to you,
 please [get in touch](mailto:support@osg-htc.org)
 and our facilitation team will be happy to discuss your individual case. 
 
-- Run sequential workflows of jobs: [Workflows with HTCondor's DAGMan](../../../htc_workloads/automated_workflows/dagman-workflows/)
+- Run sequential workflows of jobs: [Workflows with HTCondor's DAGMan](../automated_workflows/dagman-workflows.md)
 - Implement self-checkpointing for long jobs: [HTCondor Checkpointing Guide](https://htcondor.readthedocs.io/en/latest/users-manual/self-checkpointing-applications.html)
-- Submit more than 10,000 jobs at once: [FAQ](../../../overview/references/frequently-asked-questions/#max_idle)
+- Submit more than 10,000 jobs at once: [FAQ](../../overview/references/frequently-asked-questions.md#max_idle)
 - Larger or speciality resource requests: 
-	- GPUs: [GPU Jobs](../../../htc_workloads/specific_resource/gpu-jobs/)
-	- Multiple CPUs: [Multicore Jobs](../../../htc_workloads/specific_resource/multicore-jobs/)
-	- Large Memory: [Large Memory Jobs](../../../htc_workloads/specific_resource/large-memory-jobs/)
+	- GPUs: [GPU Jobs](../specific_resource/gpu-jobs.md)
+	- Multiple CPUs: [Multicore Jobs](../specific_resource/multicore-jobs.md)
+	- Large Memory: [Large Memory Jobs](../specific_resource/large-memory-jobs.md)
 
 ## Getting Help 
 
@@ -139,5 +139,5 @@ through these roadmap steps. We are available via email, office hours, appointme
 regular training opportunities! Our purpose  is to assist you with achieving your computational
 goals, so we want to hear from you!
 
-[Get Help](../../../support_and_training/support/getting-help-from-RCFs/){.md-button .md-button--primary}
-[OSPool Training](../../../support_and_training/training/osgusertraining/){.md-button .md-button--primary}
+[Get Help](../../support_and_training/support/getting-help-from-RCFs.md){.md-button .md-button--primary}
+[OSPool Training](../../support_and_training/training/osgusertraining.md){.md-button .md-button--primary}

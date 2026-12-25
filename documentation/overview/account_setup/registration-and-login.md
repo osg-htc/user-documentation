@@ -46,7 +46,7 @@ Submit an application using the following steps:
 1. Visit this account [registration page](https://registry.cilogon.org/registry/co_petitions/start/coef:211). You will be redirected to the CILogon sign in page. Select your institution and use your institutional credentials to login. You will use these credentials later to login so it is important to remember the institution you use at this step.
    
    
-      <img src="../../../assets/ap7-images/cilogon.png" class= "img-fluid"/>
+      ![](../../assets/ap7-images/cilogon.png)
    
    
    If you have issues signing in using your institutional credentials, contact us at [support@osg-htc.org](mailto:support@osg-htc.org).
@@ -55,12 +55,12 @@ Submit an application using the following steps:
 2. Once you sign in, you will be redirected to the User Enrollment page. Click "Begin" and enter your name and email address in the following page. In many cases, this information will be automatically populated. If desired, it is possible to manually edit any information automatically filled in. Once you have entered your information, click "SUBMIT".
 
 
-      <img src="../../../assets/ap7-images/comanage-enrollment-form.png" class= "img-fluid"/>
+      ![](../../assets/ap7-images/comanage-enrollment-form.png)
 
 3. After submitting your application, you will receive an email from [registry@cilogon.org](mailto:registry@cilogon.org) to verify your email address. Click the link listed in the email to be redirected to a page confirm your invitation details. Click the "ACCEPT" button to complete this step.
 
 
-      <img src="../../../assets/ap7-images/comanage-email-verification-form.png" class= "img-fluid"/>
+      ![](../../assets/ap7-images/comanage-email-verification-form.png)
 
 
 ## Account Approval by a Research Computing Facilitator

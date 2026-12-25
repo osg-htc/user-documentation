@@ -90,7 +90,7 @@ can use a key without a passphrase, but this is not recommended.
 ## Next Steps
 
 After generating the key, you will need to upload it to a web profile to use it 
-for log in. Follow the instructions here: [Log In to `uw.osg-htc.org` Access Points](../comanage-access)
+for log in. Follow the instructions here: [Log In to `uw.osg-htc.org` Access Points](comanage-access.md)
 
 
 ## Getting Help 

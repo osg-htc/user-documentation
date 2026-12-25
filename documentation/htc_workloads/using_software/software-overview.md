@@ -58,7 +58,7 @@ and Apptainer/Singularity, please see:
  
 Apptainer/ Singularity has become the preferred containerization method in scientific computing. This <a href="//www.youtube.com/embed/DA87Ba2dpNM">talk</a> is an example of how  containers are used in scientific computing. 
 
-Users can choose from a set of [pre-defined containers already available within OSG](../../../htc_workloads/using_software/available-containers-list/), 
+Users can choose from a set of [pre-defined containers already available within OSG](available-containers-list.md), 
 or can use published or custom made containers. 
 
 For jobs submitted to the OSPool, it does not matter whether you provide a Docker or

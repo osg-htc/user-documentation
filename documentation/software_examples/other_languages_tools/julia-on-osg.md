@@ -11,9 +11,9 @@ Using Julia on the OSPool
 ## Overview
 
 This guide provides an introduction to running Julia code on the Open 
-Science Pool. The [Quickstart Instructions](#quickstart-instructions) provide 
+Science Pool. The [Quickstart Instructions](../../htc_workloads/submitting_workloads/tutorial-quickstart/README.md) provide 
 an outline of job submission. The following sections provide more details about 
-installing Julia packages ([Install Julia Packages](#install-julia-packages)) and creating a complete
+installing Julia packages ([Install Julia Packages](#install-packages)) and creating a complete
 job submission ([Submit Julia Jobs](#submit-julia-jobs)). This guide assumes that 
 you have a script written in Julia and can identify the additional Julia packages 
 needed to run the script. 
@@ -21,12 +21,12 @@ needed to run the script.
 If you are using many Julia packages or have other software dependencies as 
 part of your job, you may want to manage your software via a container instead 
 of using the tar.gz file method described in this guide. The Research Computing Facilitation (RCF) team 
-maintains a [Julia container](../../../htc_workloads/using_software/available-containers-list/) that can be used as a starting point 
+maintains a [Julia container](../../htc_workloads/using_software/available-containers-list.md) that can be used as a starting point 
 for creating a customized container with added packages, or you can build your container from scratch.
 
 ## Option 1: Build a Container
 
-[Containers](../../../htc_workloads/using_software/software-overview/#use-docker-and-apptainer-containers) are an efficient way of ensuring a consistent software environment across different machines.
+[Containers](../../htc_workloads/using_software/software-overview.md#use-docker-and-apptainer-containers) are an efficient way of ensuring a consistent software environment across different machines.
 
 ### Identify Components
 
@@ -38,7 +38,7 @@ for creating a customized container with added packages, or you can build your c
 
 ### Build Julia in Apptainer
 
-To build an Apptainer image, follow [our general guide](../../../htc_workloads/using_software/containers-singularity/#building-your-own-apptainersingularity-container) and use one of the definition files listed below as a starting point. You can edit the definition file to create your custom software environment.
+To build an Apptainer image, follow [our general guide](../../htc_workloads/using_software/containers-singularity.md#build-a-container) and use one of the definition files listed below as a starting point. You can edit the definition file to create your custom software environment.
 
 **Example definition file: installing from a list of packages**
 
@@ -90,7 +90,7 @@ From: julia:1.10
 
 ### Build Julia in Docker
 
-The OSPool uses Apptainer/Singularity to execute containers. It is recommended that if you are building your own custom container, you use the Apptainer/Singularity image defintion format, as Docker images will need to be converted to Apptainer/Singularity images. However, you can still build a Julia environment within a Docker image for use on the OSPool, following [this guide](../../../htc_workloads/using_software/containers-docker/#building-your-own-docker-image). Edit the Dockerfile to create your custom software environment.
+The OSPool uses Apptainer/Singularity to execute containers. It is recommended that if you are building your own custom container, you use the Apptainer/Singularity image defintion format, as Docker images will need to be converted to Apptainer/Singularity images. However, you can still build a Julia environment within a Docker image for use on the OSPool, following [this guide](../../htc_workloads/using_software/containers-docker.md#build-a-docker-container). Edit the Dockerfile to create your custom software environment.
 
 **Example Dockerfile: installing a list of packages**
 
@@ -128,7 +128,7 @@ To use a Julia container in a job, you'll need to move the container to your OSP
 container_image = osdf:///ospool/[AP]/data/[USERNAME]/julia.sif
 ```
 
-Read more about [submitting container jobs](../../../htc_workloads/using_software/containers-singularity/#using-singularity-or-apptainer-images-in-an-htcondor-job).
+Read more about [submitting container jobs](../../htc_workloads/using_software/containers.md).
 
 HTCondor will launch your job inside the software environment you built. You can run Julia code normally without any special considerations.
 
@@ -234,7 +234,7 @@ Your job will use a bash script as the HTCondor `executable`. This script
 will contain all the steps needed to unpack the Julia binaries and 
 execute your Julia script (`script.jl` below). What follows are two example bash scripts, 
 one which can be used to execute a script with base Julia only, and one that 
-will use packages you installed to a project directory (see [Install Julia Packages](#install-julia-packages)).
+will use packages you installed to a project directory (see [Install Julia Packages](#install-packages)).
 
 #### Example Bash Script For Base Julia Only
 
@@ -279,7 +279,7 @@ the Julia Standard library) use the example script directly below.
 After creating a bash script named `julia-job.sh` to run Julia, then create a submit file to submit the job. 
 
 More details about setting up a submit file, including a submit file template, 
-can be found in our quickstart guide: [Quickstart Tutorial](../../../htc_workloads/submitting_workloads/tutorial-quickstart/)
+can be found in our quickstart guide: [Quickstart Tutorial](../../htc_workloads/submitting_workloads/tutorial-quickstart/README.md)
 
 	# File Name = julia-job.sub
 	

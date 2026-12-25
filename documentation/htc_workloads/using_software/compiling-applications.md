@@ -11,7 +11,7 @@ Compiling Software
 Due to the distributed nature of the Open Science Pool, you will always need to 
 ensure that your jobs have access to the software that will be executed. You have two options for using code on the OSG – transferring the code files by themselves, or putting the code files into a container. Sometimes code is already compiled and they offer a direct executable for the UNIX or Linux system. Those types of software can be directly used on the OSPool. If your software is dependent on different library functions and does not have a `make` or `install` command consider using containers. To learn more about containers please follow the instructions on our [container](https://portal.osg-htc.org/documentation/htc_workloads/using_software/containers-singularity/) guide. If your code is written in C or C++, and has instructions including make-this guide will help you. Moreover, this guide provides general information for compiling and using your software in the OSPool. A detailed 
 example of a specific software compilation process is additionally available 
-at [Example Compilation Guide](../../../htc_workloads/using_software/example-compilation/). 
+at [Example Compilation Guide](example-compilation.md). 
 
 > *What is compiling?*
 > The process of compiling converts human readable code into binary, 
@@ -116,13 +116,13 @@ hardware with those features. For example, if your software requires AVX2:
 
     requirements = (OSGVO_OS_STRING == "RHEL 9") && (HAS_AVX2 == True)
 
-Please see [Control Where Your Jobs Run / Job Requirements](../../../htc_workloads/using_software/requirements/)
+Please see [Control Where Your Jobs Run / Job Requirements](../specific_resource/requirements.md)
 
 ## Use Your Software
 
 When submitting jobs, you will need to transfer a copy of your compiled software, 
 and any dynamically-linked dependencies that you also installed. Our 
-[Introduction to Data Management on OSG](../../../htc_workloads/managing_data/overview) 
+[Introduction to Data Management on OSG](../managing_data/overview.md) 
 guide is a good starting point for more information for selecting the appropriate
 methods for transferring you software. Depending on your job workflow, it may be possible 
 to directly specify your executable binary as the `executable` in your HTCondor 
