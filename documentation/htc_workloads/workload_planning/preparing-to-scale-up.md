@@ -27,8 +27,7 @@ your job resource requests **before** scaling up to submit your full set of jobs
 Additional information is also available from the following "Introduction to High Throughput Computing with HTCondor" 2020 OSG Virtual 
 Pilot School lecture video:
 
-<a href="https://youtu.be/oMAvxsFJaw4">
-    <img alt="2020 VSP dHTC with HTCondor" src="/images/2020-vsp-intro-dHTC-HTcondor-thumbnail.png" width="360" height="204"></a>
+[![2020 VSP dHTC with HTCondor](../../assets/2020-vsp-intro-dHTC-HTcondor-thumbnail.png){ width="360" }](https://youtu.be/oMAvxsFJaw4)
 
 ## Always Start With Test Jobs
 
@@ -161,7 +160,7 @@ Gathering information about how, what, and where a job ran can be important for 
 | `condor_q <JobID> -l` | Prints all information related to a job including attributes and run information about a job in the queue. Output includes `JobDurationCategory`, `ServerTime`, `SubmitFile`, etc. Also works with `condor_history`. |
 | `condor_q <JobID> -af <AttributeName1> <AttributeName2>` | Prints information about an attribute or list of attributes for a single job using the autoformat `-af` flag. The list of possible attributes can be found using `condor_q <JobID> -l`. Also works with `condor_history`.  |
 | `condor_q -constraint '<Attribute> == "<value>"' `  | The `-constraint` flag allows users to find all jobs with a certain value for a given parameter. This flag supports searching by more than one parameter and different operators (e.g. `=!=`). Also works with `condor_history`.  |
-| `condor_q -better-analyze <JobID> -pool <PoolName>` | Shows a list of the number of slots matching a job's requirements. For more information, see [Troubleshooting Job Errors](../../../htc_workloads/submitting_workloads/tutorial-error101/). |
+| `condor_q -better-analyze <JobID> -pool <PoolName>` | Shows a list of the number of slots matching a job's requirements. For more information, see [Check why your job is idle](../submitting_workloads/monitor_review_jobs.md#check-why-your-job-is-idle-for-long-periods-of-time). |
 
 
 Additional `condor_q` flags involved in optimizing and troubleshooting jobs include:

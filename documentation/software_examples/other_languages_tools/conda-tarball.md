@@ -91,7 +91,7 @@ Finally, use `conda pack` to create a zipped tar.gz file of your environment (su
 When this step finishes, you should see a file in your current directory named `env-name.tar.gz`.
 
 ### 4. Check Size of Conda Environment Tar Archive
-The tar archive, `env-name.tar.gz`, created in the previous step will be used as input for subsequent job submission. As with all job input files, you should check the size of this Conda environment file. **If >1GB in size, you should move the file to either your `/public` or `/protected` folder, and transfer it to/from jobs using the `osdf:///` link, as described in [Overview: Data Staging and Transfer to Jobs](../../htc_workloads/managing_data/overview.md).** This is the most efficient way to transfer large files to/from jobs. 
+The tar archive, `env-name.tar.gz`, created in the previous step will be used as input for subsequent job submission. As with all job input files, you should check the size of this Conda environment file. **If >1GB in size, you should move the file to your `/ospool/apXX/data/<username>` folder, and transfer it to/from jobs using the `osdf:///` link, as described in [Overview: Data Staging and Transfer to Jobs](../../htc_workloads/managing_data/overview.md).** This is the most efficient way to transfer large files to/from jobs. 
 
 ### 5. Create a Job Executable
 The job will need to go through a few steps to use this “packed” conda environment; first, setting the `PATH`, then unzipping the environment, then activating it, and finally running whatever program you like. The script below is an example of what is needed (customize as indicated to match your choices above). For future reference, let's call this executable `conda_science.sh`. 
@@ -121,7 +121,7 @@ The job will need to go through a few steps to use this “packed” conda envir
 In your HTCondor submit file, make sure to have the following:
 
 * Your executable should be the the bash script you created in [step 5](#5-create-a-job-executable).
-* Remember to transfer your Python script and the environment `tar.gz` file to the job. If the `tar.gz` file is larger than 1GB, please move the file to either your `/protected` or `/public` directories and use the `osdf:///` file delivery mechanism as described above. 
+* Remember to transfer your Python script and the environment `tar.gz` file to the job. If the `tar.gz` file is larger than 1GB, please move the file to your `/ospool/apXX/data/<username>` directory and use the `osdf:///` file delivery mechanism as described above. 
 
 An example submit file could look like: 
 
@@ -144,9 +144,10 @@ output = science_with_conda.out
 # Transfer any file needed for our job to complete. 
 transfer_input_files = osdf:///ospool/apXX/data/alice/env-name.tar.gz, hello.py
 
-In the line above, the `XX` in `apXX` should be replaced with the numbers corresponding to your access point. 
+# In the line above, replace the XX in apXX with the number of your access point.
+
 # Specify Job duration category as "Medium" (expected runtime <10 hr) or "Long" (expected runtime <20 hr). 
-+JobDurationCategory = “Medium”
++JobDurationCategory = "Medium"
 
 # Tell HTCondor requirements (e.g., operating system) your job needs, 
 # what amount of compute resources each job will need on the computer where it runs.

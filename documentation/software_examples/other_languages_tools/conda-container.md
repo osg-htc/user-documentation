@@ -84,7 +84,7 @@ It is important to use the correct transfer mechanism to get the
 image to your job. Please make sure you use [OSDF](../../htc_workloads/managing_data/osdf.md)
 and version your container in the filename. For example:
 
-    $ cp my-container.sif /ospool/protected/<username>/my-container-v1.sif
+    $ cp my-container.sif /ospool/apXX/data/<username>/my-container-v1.sif
 
 ### Submit Jobs
 
@@ -94,7 +94,7 @@ An example submit file could look like:
 # File Name: conda_submission.sub
 
 # specify the newly built image
-container_image = osdf:///ospool/protected/<username>/my-container-v1.sif
+container_image = osdf:///ospool/apXX/data/<username>/my-container-v1.sif
 
 # Specify your executable (single binary or a script that runs several
 #  commands) and arguments to be passed to jobs. 
@@ -113,7 +113,7 @@ output = science_with_conda.out
 transfer_input_files = 
 
 # Specify Job duration category as "Medium" (expected runtime <10 hr) or "Long" (expected runtime <20 hr). 
-+JobDurationCategory = “Medium”
++JobDurationCategory = "Medium"
 
 # Tell HTCondor requirements your job needs, 
 # what amount of compute resources each job will need on the computer where it runs.

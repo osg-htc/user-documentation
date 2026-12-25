@@ -49,7 +49,7 @@ If your account is on the uw.osg-htc.org Access Points (e.g., accounts on ap40.u
 
 !!! warning "AP20, AP21, and AP23 Accounts Have Been Migrated!"
 
-    If your account is on the OSG Connect Access points (e.g., accounts on ap20.uc.osg-htc.org, ap21.uc.osg-htc.org), your account has moved! For more information on how to re-gain access to your account, refer to: [OSPool Service Migration for AP20, AP21, and AP23](https://portal.osg-htc.org/documentation/support_and_training/ap20-21-migration-fall2025)
+    If your account is on the OSG Connect Access points (e.g., accounts on ap20.uc.osg-htc.org, ap21.uc.osg-htc.org), your account has moved! To regain access to your account, [contact us](../../support_and_training/support/getting-help-from-RCFs.md).
 
 
 ## 3. Learn to Submit HTCondor Jobs
@@ -85,8 +85,8 @@ Finally, here are some additional guides specific to some of the most common scr
 
 - [Python](../../software_examples/python/manage-python-packages.md)
 - [R](../../software_examples/r/tutorial-R/README.md)
-- [Tensorflow](../../../software_examples/ai/tutorial-tensorflow-containers/)
-- [BLAST](../../../software_examples/bioinformatics/tutorial-blast-split/)
+- [Tensorflow](../../software_examples/ai/tensorflow.md)
+- [BLAST](https://github.com/OSGConnect/tutorial-blast-split)
 
 ### Manage your data
 

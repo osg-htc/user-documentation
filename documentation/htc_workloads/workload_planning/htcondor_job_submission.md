@@ -93,7 +93,7 @@ More information on special variables like "$1", "$2", and "$@" can be found [he
 
 Additionally, the JobDurationCategory must be listed anywhere prior to the final ‘queue’ statement of the submit file, as below:
 
-    +JobDurationCategory = “Medium”
+    +JobDurationCategory = "Medium"
    
 | **JobDurationCategory** | **Expected Job Duration** | Maximum Allowed Duration |
 |:---------|:------------|:-------------|
@@ -211,7 +211,7 @@ To remove a specific job, use `condor_rm <JobID, ClusterID, Username>`. Example:
 
 1. **Examine Job Success** Within the log file, you can see information about the completion of each job, including a system error code (as seen in "return value 0"). You can use this code, as well as information in your ".err" file and other output files, to determine what issues your job(s) may have had, if any.
 
-2. **Improve Efficiency** Researchers with input and output files greater than 1GB, should store them in their `/protected` directory instead of `/home` to improve file transfer efficiency. See our data transfer guides to learn more. 
+2. **Improve Efficiency** Researchers with input and output files greater than 1GB, should store them in their `/ospool/apXX/data/<username>` directory instead of `/home` to improve file transfer efficiency. See our [data guide](../managing_data/overview.md) to learn more. 
 
 3. **Get the Right Resource Requests**
 Be sure to always add or modify the following lines in your submit files, as appropriate, and after running a few tests.

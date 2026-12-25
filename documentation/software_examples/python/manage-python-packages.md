@@ -144,4 +144,3 @@ For assistance or questions, please email the OSG Research Facilitation
 team  at [support@osg-htc.org](mailto:support@osg-htc.org) or visit the [help desk and community forums](http://support.opensciencegrid.org).
 
 [module-guide]: ../../htc_workloads/using_software/software-request.md
-[data-intro]: ../../../htc_workloads/managing_data/osgconnect-storage/

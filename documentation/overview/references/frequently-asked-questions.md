@@ -92,7 +92,7 @@ Additionally, users may install their software into a Docker container which can
 <details>
 <summary>Are there any restrictions on installing commercial softwares?</summary>
 <br>
-We can only *directly* support software that is freely distributable. At present, we do not have or support most commercial software due to licensing issues. (One exception is running <a href="https://osg-htc.org/acknowledging.html](https://portal.osg-htc.org/documentation/software_examples/matlab_runtime/tutorial-matlab-HelloWorld/">MATLAB standalone executables</a> which have been compiled with the MATLAB Compiler Runtime).  Software that is licensed to individual users (and not to be shared between users) can be staged within the user's `/home` or  `/protected` directories, but should not be staged in OSG's `/public` data staging locations. See  <a href="https://portal.osg-htc.org/documentation/overview/references/policy/">OSPool policies</a> for more information. Please get in touch with any questions about licensed software.
+We can only *directly* support software that is freely distributable. At present, we do not have or support most commercial software due to licensing issues. (One exception is running <a href="https://portal.osg-htc.org/documentation/software_examples/matlab_runtime/tutorial-matlab-HelloWorld/">MATLAB standalone executables</a> which have been compiled with the MATLAB Compiler Runtime).  Software that is licensed to individual users (and not to be shared between users) can be staged within the user's `/home` or `/ospool/apXX/data/<username>` directories, but should not be staged in public OSDF locations. See  <a href="https://portal.osg-htc.org/documentation/overview/references/policy/">OSPool policies</a> for more information. Please get in touch with any questions about licensed software.
 <br>
 </details>
  
@@ -187,7 +187,7 @@ You can transfer data using `scp`, `rsync`, or other common Unix tools. See <a h
 <details>
 <summary>Is there any support for private data?</summary>
 <br>
-Data stored in `/protected` and in `/home` is not publically accessible. <b>Sensitive data, such as HIPAA data, is not allowed to be uploaded or analyzed using OSG resources.</b>
+Data stored in <code>/ospool/apXX/data/&lt;username&gt;</code> and in <code>/home</code> is not publically accessible. <b>Sensitive data, such as HIPAA data, is not allowed to be uploaded or analyzed using OSG resources.</b>
 <br>
 </details>
 
