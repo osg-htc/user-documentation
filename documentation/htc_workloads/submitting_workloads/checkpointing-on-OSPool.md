@@ -73,7 +73,7 @@ An example submit file for an exit driven checkpointing job looks like:
 
     +JobDurationCategory = "Medium"
     
-    cpu                         = 1
+    request_cpus                = 1
     request_disk                = 2 GB
     request_memory              = 2 GB 
     

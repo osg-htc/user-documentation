@@ -51,8 +51,8 @@ with user-defined variables. Additional examples and use cases are provided furt
     another option that can be helpful in organizing multi-job submissions.
 
 These `queue` options are also described in the following video from HTCondor Week 2020: 
-<a href="https://www.youtube.com/watch?v=m7dQChJH5LU">
-	<img alt="2020 HTCondor Week Presentation" src="/images/multi-job-submit-video-thumbnail.png" width="360" height="204"></a>
+
+[![2020 HTCondor Week Presentation](../../assets/multi-job-submit-video-thumbnail.png){ width="360" }](https://www.youtube.com/watch?v=m7dQChJH5LU)
 
 [Submitting Multiple Jobs Using HTCondor Video](https://www.youtube.com/watch?v=m7dQChJH5LU)
 

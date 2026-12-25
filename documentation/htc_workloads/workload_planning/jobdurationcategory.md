@@ -23,7 +23,7 @@ faster and are interrupted less, while shorter jobs can run across more of the O
 ## Specify a Job Duration Category
 The JobDurationCategory must be listed anywhere prior to the final ‘queue’ statement of the submit file, as below:
 
-    +JobDurationCategory = “Long”
+    +JobDurationCategory = "Long"
    
 | **JobDurationCategory** | **Expected Job Duration** | Maximum Allowed Duration |
 |:---------|:------------|:-------------|
